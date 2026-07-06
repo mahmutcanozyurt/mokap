@@ -132,6 +132,8 @@ if (form) {
 
     const data = Object.fromEntries(new FormData(form).entries());
     data.hizmetler = [...form.querySelectorAll('input[name="hizmet"]:checked')].map((i) => i.value);
+    delete data.hizmet; // hizmetler dizisi varken tekil checkbox değeri gereksiz
+    delete data.kvkk;   // onay kutusunun "on" değerinin veritabanında yeri yok (form zaten required ile zorluyor)
     const waUrl = buildWhatsAppUrl(data);
 
     const submitBtn = form.querySelector('button[type="submit"]');

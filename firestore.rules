@@ -3,9 +3,21 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // Teklif talepleri: herkes oluşturabilir (public form), sadece giriş yapmış admin okur/günceller/siler
+    // Teklif talepleri: herkes oluşturabilir (public form) ama sadece formun gönderdiği
+    // şekil/boyutta — spam ve kötü niyetli büyük/serbest dokümanlara karşı doğrulama.
+    // Okuma/güncelleme/silme sadece giriş yapmış admin.
     match /teklifler/{docId} {
-      allow create: if true;
+      allow create: if
+        request.resource.data.keys().hasOnly(['adSoyad', 'telefon', 'eposta', 'bolge', 'mekanTipi', 'buyukluk', 'notlar', 'hizmetler', 'tarih', 'status']) &&
+        request.resource.data.adSoyad is string && request.resource.data.adSoyad.size() > 0 && request.resource.data.adSoyad.size() <= 100 &&
+        request.resource.data.telefon is string && request.resource.data.telefon.size() > 0 && request.resource.data.telefon.size() <= 30 &&
+        request.resource.data.bolge is string && request.resource.data.bolge.size() <= 100 &&
+        request.resource.data.mekanTipi is string && request.resource.data.mekanTipi.size() <= 50 &&
+        request.resource.data.buyukluk is string && request.resource.data.buyukluk.size() <= 100 &&
+        request.resource.data.hizmetler is list && request.resource.data.hizmetler.size() >= 1 && request.resource.data.hizmetler.size() <= 10 &&
+        request.resource.data.status == 'yeni' &&
+        (!('eposta' in request.resource.data) || (request.resource.data.eposta is string && request.resource.data.eposta.size() <= 100)) &&
+        (!('notlar' in request.resource.data) || (request.resource.data.notlar is string && request.resource.data.notlar.size() <= 500));
       allow read, update, delete: if request.auth != null;
     }
 

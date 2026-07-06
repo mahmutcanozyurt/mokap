@@ -131,6 +131,9 @@
         return;
       }
 
+      // Ziyaretçi girdisi innerHTML ile basılıyor — XSS'e karşı zorunlu kaçış
+      const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
       recentBox.innerHTML = recentSnap.docs.map((docSnap) => {
         const d = docSnap.data();
         const t = d.tarih?.toDate ? d.tarih.toDate() : new Date(d.tarih);
@@ -138,10 +141,10 @@
         return `
           <div class="admin-list-item">
             <div class="admin-list-item__body">
-              <div class="admin-list-item__title">${d.adSoyad || '—'}</div>
-              <div class="admin-list-item__meta">${d.telefon || ''} · ${d.bolge || ''} · ${tarihStr}</div>
+              <div class="admin-list-item__title">${esc(d.adSoyad) || '—'}</div>
+              <div class="admin-list-item__meta">${esc(d.telefon)} · ${esc(d.bolge)} · ${tarihStr}</div>
             </div>
-            <span class="admin-badge admin-badge--${(d.status || 'yeni') === 'yeni' ? 'new' : d.status === 'tamamlandi' ? 'done' : 'progress'}">${(d.status || 'yeni').replace('tamamlandi', 'Tamamlandı').replace('yeni', 'Yeni').replace('aranacak', 'Aranacak')}</span>
+            <span class="admin-badge admin-badge--${(d.status || 'yeni') === 'yeni' ? 'new' : d.status === 'tamamlandi' ? 'done' : 'progress'}">${{ yeni: 'Yeni', aranacak: 'Aranacak', tamamlandi: 'Tamamlandı' }[d.status || 'yeni'] || 'Yeni'}</span>
           </div>`;
       }).join('');
     });
