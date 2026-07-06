@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>İçerik Tohumlama — Admin Panel</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="icon" type="image/png" href="../assets/img/mokap-logo-icon.png">
+</head>
+<body class="admin-body">
+
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="adminSidebar">
+      <button class="admin-sidebar__close" id="adminSidebarClose" aria-label="Menüyü kapat"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      <a href="index.html" class="admin-sidebar__logo">
+        <img src="../assets/img/mokap-logo-icon.png" alt="MOKAP" width="30" height="30">
+        MOKAP<span>Temizlik</span>
+      </a>
+      <a href="index.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+        Genel Bakış
+      </a>
+      <a href="teklifler.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+        Teklif Talepleri
+      </a>
+      <a href="hizmetler.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+        Hizmetler
+      </a>
+      <a href="calismalar.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+        Çalışmalar
+      </a>
+      <a href="referanslar.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+        Referanslar
+      </a>
+      <a href="bolgeler.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+        Bölgeler
+      </a>
+      <a href="sss.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+        SSS
+      </a>
+      <a href="istatistikler.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+        İstatistikler
+      </a>
+      <a href="seed.html" class="admin-nav-link is-active">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9Z"/><path d="M12 22C7.03 22 3 17.97 3 13c4.97 0 9 4.03 9 9Z"/><path d="M12 13c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9Z"/><path d="M12 13C7.03 13 3 8.97 3 4c4.97 0 9 4.03 9 9Z"/></svg>
+        İçerik Tohumlama
+      </a>
+      <div class="admin-sidebar__footer">
+        <div class="admin-sidebar__user" id="adminUserEmail">…</div>
+        <button class="admin-logout-btn" id="adminLogoutBtn">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Çıkış Yap
+        </button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-header">
+        <button class="admin-nav-toggle" id="adminNavToggle" aria-label="Menü">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+        <div>
+          <h1>İçerik Tohumlama</h1>
+          <p>Sitenin mevcut statik içeriğini (10 hizmet, 6 bölge, 10 SSS) Firestore'a bir kerede aktarın.</p>
+        </div>
+      </div>
+
+      <div class="admin-panel">
+        <div class="admin-panel__head"><h2>Tek Seferlik Kurulum</h2></div>
+        <div class="admin-form-grid admin-form-grid--full">
+          <p style="color:var(--color-text-muted)">
+            Bu işlem, sitede zaten yayında olan hizmet, bölge ve SSS içeriklerini Firestore'a kopyalar.
+            Böylece admin panelden düzenlemeye hemen başlayabilirsiniz. <strong>Firestore'da zaten kayıt varsa üzerine yazılır</strong> —
+            sadece ilk kurulumda bir kez çalıştırmanız yeterlidir.
+          </p>
+          <div id="seedStatus"></div>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap">
+            <button class="btn btn--primary" id="seedBtn">Tüm İçeriği Tohumla</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module">
+    import { requireAuth, initAdminShell, showToast } from '../js/admin-auth.js';
+    import { db } from '../js/firebase-init.js';
+    import { doc, setDoc, getDoc, collection, addDoc, getDocs } from 'https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js';
+
+    const HIZMETLER = [
+      { slug: 'apartman-temizligi', title: 'Apartman Temizliği', lead: 'Apartmanınızın tüm rutin temizlik ihtiyacını tek pakette, düzenli ve denetlenen bir programla üstleniyoruz.', body: 'Bina girişinden çatı katına, apartmanın günlük yaşamını etkileyen her ortak alanı kapsayan bu hizmet, apartman ve site yönetimlerinin en çok tercih ettiği pakettir. Sabit fiyat ve yazılı sözleşmeyle, hangi gün hangi işin yapılacağı baştan bellidir.', bullets: ['Bina girişi, hol ve asansör kabini temizliği', 'Katlardan günlük çöp alımı ve konteyner dezenfeksiyonu', 'Ortak alan camları ve posta panosu düzeni', 'Sigortalı personel, aksamayan yedek garantisi'], freq: 'Her gün', audience: 'Apartman ve site yönetimleri, kat malikleri kurulları', img: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&q=75&fit=crop', imgAlt: 'Apartman ortak alanlarının profesyonel temizliği' },
+      { slug: 'merdiven-temizligi', title: 'Merdiven Temizliği', lead: 'Binanın en çok kullanılan alanı olan merdivenlerin haftalık programlı, ıslak-kuru detaylı temizliğini yapıyoruz.', body: 'Merdivenler bir apartmanın günlük yıpranmaya en çok maruz kalan bölümüdür. Düzenli bakım yapılmadığında hem görüntü hem de zemin ömrü hızla bozulur. Haftalık sabit programla bu sorunu ortadan kaldırıyoruz.', bullets: ['Basamak ve sahanlıkların ıslak paspasla silinmesi', 'Korkuluk, tırabzan ve küpeşte temizliği', 'Kat pencereleri ve aydınlatma armatürlerinin silinmesi', 'Örümcek ağı ve toz alma, kapı önü düzeni'], freq: 'Haftalık', audience: 'Merdiven kullanımı yoğun, çok katlı apartman ve siteler', img: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200&q=75&fit=crop', imgAlt: 'Bina iç merdiveni ve ortak alan' },
+      { slug: 'ev-temizligi', title: 'Ev Temizliği', lead: 'Taşınma öncesi/sonrası ya da periyodik ev temizliğini, sigortalı ve referanslı personelle güvenle yapıyoruz.', body: 'Evinize güvendiğiniz kişilerin girmesi önemlidir. Bu yüzden ev temizliği ekibimizdeki her personel referans kontrolünden geçer ve sigortalı çalışır. Tek seferlik büyük temizlikten haftalık düzenli bakıma kadar esnek seçenekler sunuyoruz.', bullets: ['Mutfak, banyo ve tuvaletlerde detaylı hijyen', 'Zemin, cam ve mobilya yüzeylerinin temizliği', 'Toz alma, süpürme ve paspaslama', 'Tek seferlik veya haftalık/aylık program'], freq: 'Esnek program', audience: 'Taşınma yapan aileler, düzenli ev bakımı isteyen kişiler', img: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=1200&q=75&fit=crop', imgAlt: 'Ev temizliği malzemeleri' },
+      { slug: 'insaat-temizligi', title: 'İnşaat Temizliği', lead: 'Yeni yapılan veya tadilat gören mekânları teslime hazır hale getirmek için kaba ve ince inşaat temizliği yapıyoruz.', body: 'İnşaat veya tadilat sonrası bırakılan toz, boya kalıntısı ve moloz artıkları uzman ekip ve doğru ekipman olmadan tam temizlenemez. Teslim tarihine göre planlama yaparak mekânı anahtar teslim duruma getiriyoruz.', bullets: ['Moloz ve inşaat artığı sonrası genel toz alma', 'Boya, çimento ve silikon kalıntısı temizliği', 'Cam, doğrama ve seramik yüzey parlatma', 'Makineli zemin yıkama ile teslime hazır hale'], freq: 'Tek seferlik', audience: 'Yeni konut projeleri, tadilat sonrası teslim bekleyen mülk sahipleri', img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=75&fit=crop', imgAlt: 'İnşaat sonrası temizlik' },
+      { slug: 'ofis-temizligi', title: 'Ofis Temizliği', lead: 'Çalışanlarınız gelmeden önce ya da mesai sonrası, işleyişi aksatmayan düzenli ofis temizliği sağlıyoruz.', body: 'Ofis temizliğinde önemli olan işin görünür olmaması, sadece sonucunun hissedilmesidir. Ekiplerimiz mesai saatleri dışında çalışarak günlük iş akışınızı hiç etkilemez ve her sabah temiz bir ofise gelmenizi sağlar.', bullets: ['Çalışma masaları ve toplantı odalarının düzeni', 'Mutfak, çay ocağı ve ıslak hacim hijyeni', 'Çöp toplama ve geri dönüşüm ayrıştırma', 'Cam, zemin ve elektronik yüzey temizliği'], freq: 'Günlük / Haftalık', audience: 'Küçük ve orta ölçekli işletmeler, kurumsal ofisler', img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=75&fit=crop', imgAlt: 'Modern ofis alanı temizliği' },
+      { slug: 'avm-temizligi', title: 'AVM Temizliği', lead: 'Yoğun ziyaretçi trafiği olan alışveriş merkezleri için gün içi ve gece vardiyalı profesyonel ekipler sağlıyoruz.', body: 'AVM temizliği, sürekli hareket halindeki büyük bir alanı, ziyaretçiyi rahatsız etmeden temiz tutmayı gerektirir. Vardiyalı çalışma modeli ve endüstriyel makine parkurumuzla gün boyu ve kapanış sonrası kapsamlı temizlik sunuyoruz.', bullets: ['Ortak alan, yürüyüş yolu ve vitrin önü temizliği', 'Tuvalet ve lavaboların saatlik hijyen kontrolü', 'Otopark ve dış cephe süpürme-yıkama', 'Endüstriyel makine parkuru ile hızlı müdahale'], freq: 'Günlük, vardiyalı', audience: 'Alışveriş merkezi yönetimleri ve mağaza işletmecileri', img: 'https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1200&q=75&fit=crop', imgAlt: 'AVM ortak alanları' },
+      { slug: 'fabrika-temizligi', title: 'Fabrika & İşyeri Temizliği', lead: 'Üretim tesisleri ve işyerleri için iş güvenliği kurallarına uygun, planlı endüstriyel temizlik hizmeti veriyoruz.', body: 'Fabrika ve üretim tesislerinde temizlik, hem hijyen hem de iş güvenliği açısından kritik önemdedir. Ekibimiz iş güvenliği ekipmanlarıyla donatılmış olarak, vardiya saatlerinize uyumlu şekilde çalışır.', bullets: ['Üretim alanı, hat çevresi ve depo temizliği', 'Yemekhane, soyunma odası ve sosyal tesisler', 'Endüstriyel zemin yıkama ve cila uygulaması', 'Vardiyaya uyumlu, iş güvenliği donanımlı ekip'], freq: 'Vardiyalı program', audience: 'Üretim tesisleri, depolar, atölyeler', img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&q=75&fit=crop', imgAlt: 'Endüstriyel tesis temizliği' },
+      { slug: 'dezenfeksiyon', title: 'Dezenfeksiyon Hizmeti', lead: 'Sağlığa uygun onaylı ürünlerle, ortak alan ve kapalı mekânlarda periyodik veya tek seferlik dezenfeksiyon uyguluyoruz.', body: 'Dezenfeksiyon, özellikle ortak kullanım alanlarında bulaş riskini azaltmanın en etkili yollarından biridir. ULV sisleme cihazlarımız ve onaylı ürünlerimizle, insan ve evcil hayvan sağlığını riske atmadan kapsamlı uygulama yapıyoruz.', bullets: ['ULV cihazı ile sisleme ve yüzey uygulaması', 'Asansör, kapı kolu ve ortak temas noktaları', 'İnsan ve evcil hayvan sağlığına uygun ürünler', 'Salgın dönemlerinde artırılmış sıklık seçeneği'], freq: 'Periyodik / Tek seferlik', audience: 'Sağlık kurallarına duyarlı her türlü işletme ve konut', img: 'https://images.unsplash.com/photo-1584744982491-665216d95f8b?w=1200&q=75&fit=crop', imgAlt: 'Profesyonel dezenfeksiyon uygulaması' },
+      { slug: 'site-yonetimi', title: 'Site & Apartman Yönetimi', lead: 'Profesyonel bina yönetimi, aidat takibi ve şeffaf raporlama hizmetimiz çok yakında Kayseri\'de sizlerle.', body: 'Gönüllü apartman yöneticiliğinin getirdiği yük ve zaman kaybını ortadan kaldıran profesyonel yönetim hizmetimizi hazırlıyoruz. Aidat tahsilatından bakım takibine kadar tüm süreç şeffaf raporlamayla yönetilecek.', bullets: ['Aidat tahsilatı ve gider takibi', 'Aylık gelir-gider raporlaması', 'Bakım ve arıza süreçlerinin yönetimi'], freq: 'Yakında', audience: 'Profesyonel yönetime geçmek isteyen siteler', img: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=75&fit=crop', imgAlt: 'Site ve apartman yönetimi' },
+      { slug: 'mobil-kapicilik', title: 'Mobil Kapıcılık Hizmeti', lead: 'Tam zamanlı kapıcıya ihtiyaç duymayan binalar için haftanın belirli günleri gelen esnek mobil ekip çok yakında.', body: 'Küçük ölçekli apartmanlar için tam zamanlı kapıcı istihdamı çoğu zaman maliyetli ve gereksizdir. Mobil kapıcılık hizmetimiz, programlı ziyaretlerle aynı işlevi çok daha uygun maliyetle sağlayacak.', bullets: ['Programlı gün ve saatlerde düzenli ziyaret', 'Çöp toplama ve ortak alan temizliği', 'Kapıcı dairesi maliyeti olmadan tam hizmet'], freq: 'Yakında', audience: 'Tam zamanlı kapıcı istihdam etmek istemeyen küçük binalar', img: 'https://images.unsplash.com/photo-1582139329536-e7284fece509?w=1200&q=75&fit=crop', imgAlt: 'Mobil kapıcılık hizmeti' },
+    ];
+
+    const BOLGELER = [
+      { slug: 'melikgazi', ad: 'Melikgazi', aciklama: 'Melikgazi\'de apartman temizliği, kapıcılık ve site bakım hizmetleri. Sahabiye, Hunat, Mimarsinan, Beyazşehir ve çevresindeki tüm mahallelerde düzenli hizmet.', sira: 1 },
+      { slug: 'kocasinan', ad: 'Kocasinan', aciklama: 'Kocasinan\'da site temizlik şirketi arayan yönetimlere merdiven temizliği, çöp toplama ve çevre bakımı. Erkilet, Ziya Gökalp, Yenişehir ve tüm bölgede hizmetinizdeyiz.', sira: 2 },
+      { slug: 'talas', ad: 'Talas', aciklama: 'Talas\'ta apartman ve site yönetimlerine kapıcılık hizmeti. Mevlana, Yenidoğan, Bahçelievler ve üniversite çevresindeki sitelerde düzenli temizlik ve bakım.', sira: 3 },
+      { slug: 'hacilar', ad: 'Hacılar', aciklama: 'Hacılar bölgesinde bina temizliği ve çevre bakım hizmetleri. Site ve apartman yönetimleri için haftalık genel temizlik ve dönemsel derin temizlik programları.', sira: 4 },
+      { slug: 'incesu', ad: 'İncesu', aciklama: 'İncesu\'da apartman temizlik ve kapıcılık hizmetleri. Yeni yapılan konut projeleri ve mevcut siteler için esnek hizmet paketleri sunuyoruz.', sira: 5 },
+      { slug: 'develi', ad: 'Develi', aciklama: 'Develi\'de bina bakım ve temizlik çözümleri. Apartman yönetimlerine çöp toplama, merdiven temizliği ve ortak alan bakımı için düzenli programlar.', sira: 6 },
+    ];
+
+    const SSS = [
+      { soru: 'Fiyatlandırma nasıl yapılıyor?', cevap: 'Bina büyüklüğü, daire sayısı ve seçilen hizmetlere göre sabit aylık fiyat belirlenir. Ücretsiz keşif sonrası net teklif sunulur; sözleşme süresince sürpriz maliyet olmaz.', sira: 1 },
+      { soru: 'Personel sigortalı mı?', cevap: 'Evet. Tüm personelimiz SGK\'lı olarak çalışır; işveren yükümlülükleri ve yasal sorumluluk tamamen firmamıza aittir. Yönetimin üzerinde hiçbir personel riski kalmaz.', sira: 2 },
+      { soru: 'Personel izne çıkarsa veya rapor alırsa hizmet aksar mı?', cevap: 'Hayır. Yedek personel havuzumuz sayesinde izin, rapor veya ayrılık durumlarında aynı gün ikame personel görevlendirilir; hizmet kesintisiz devam eder.', sira: 3 },
+      { soru: 'Sözleşme süresi ne kadar?', cevap: 'Standart sözleşmemiz yıllıktır; ancak binanızın ihtiyacına göre daha esnek süreler de belirlenebilir. Kapsam, sıklık ve fiyat sözleşmede açıkça yazılıdır.', sira: 4 },
+      { soru: 'Hizmet sıklığını sonradan değiştirebilir miyiz?', cevap: 'Evet. Bina ihtiyaçları değiştikçe hizmet kapsamı ve sıklığı güncellenebilir; fiyat da buna göre yeniden düzenlenir.', sira: 5 },
+      { soru: 'Keşif ücretli mi?', cevap: 'Hayır, keşif ve teklif tamamen ücretsizdir ve hiçbir taahhüt gerektirmez.', sira: 6 },
+      { soru: 'Temizlik malzemelerini kim sağlıyor?', cevap: 'Talebe göre iki model sunuyoruz: malzeme dahil paket veya yönetim tarafından sağlanan malzemeyle hizmet. Keşifte birlikte netleştiririz.', sira: 7 },
+      { soru: 'Denetim ve raporlama nasıl işliyor?', cevap: 'Saha sorumlumuz binanızı düzenli ziyaret eder, kontrol listesi üzerinden denetim yapar ve yönetime raporlar. Eksikler kayıt altına alınır ve takip edilir.', sira: 8 },
+      { soru: 'Hangi bölgelere hizmet veriyorsunuz?', cevap: 'Kayseri genelinde; başta Melikgazi, Kocasinan, Talas, Hacılar, İncesu ve Develi olmak üzere tüm ilçelere hizmet veriyoruz.', sira: 9 },
+      { soru: 'Fatura kesiyor musunuz?', cevap: 'Evet. Tüm hizmetlerimiz sözleşmeli ve faturalıdır; apartman yönetimi muhasebesine uygun düzenli belge sağlanır.', sira: 10 },
+    ];
+
+    const CALISMALAR = [
+      { baslik: 'Palmiye Sitesi — Haftalık Genel Temizlik', aciklama: 'Melikgazi\'de 42 daireli sitede merdiven, giriş ve ortak alanların düzenli bakımı.', gorsel: 'https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=1200&q=75&fit=crop', imgAlt: 'Palmiye Sitesi haftalık genel temizlik çalışması', bolge: 'Melikgazi', sira: 1 },
+      { baslik: 'Gül Apartmanı — Dönemsel Derin Temizlik', aciklama: 'Kocasinan\'da bayram öncesi cam, cephe ve zemin cilalama uygulaması.', gorsel: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=1200&q=75&fit=crop', imgAlt: 'Gül Apartmanı derin temizlik çalışması', bolge: 'Kocasinan', sira: 2 },
+      { baslik: 'Mevlana Sitesi — Kapıcılık Hizmeti', aciklama: 'Talas\'ta üniversite çevresindeki sitede günlük çöp toplama ve ortak alan bakımı.', gorsel: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&q=75&fit=crop', imgAlt: 'Üniversite çevresi site kapıcılık hizmeti', bolge: 'Talas', sira: 3 },
+      { baslik: 'MDY Gayrimenkul — Ofis Temizliği', aciklama: 'Mesai sonrası düzenli ofis temizliği; toplantı odaları ve ortak mutfak alanı dahil.', gorsel: 'https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=1200&q=75&fit=crop', imgAlt: 'MDY Gayrimenkul ofis temizliği çalışması', bolge: 'Melikgazi', sira: 4 },
+      { baslik: 'Yeni Konut Projesi — İnşaat Sonrası Temizlik', aciklama: 'Hacılar\'da teslim öncesi 24 dairelik projede kaba ve ince temizlik uygulaması.', gorsel: 'https://images.unsplash.com/photo-1600607687644-c7531e489ece?w=1200&q=75&fit=crop', imgAlt: 'Yeni konut projesi inşaat sonrası temizlik', bolge: 'Hacılar', sira: 5 },
+      { baslik: 'Develi Sitesi — Ortak Alan Bakımı', aciklama: 'Develi\'de haftalık merdiven, çevre ve çöp toplama hizmetlerinin bir arada yürütülmesi.', gorsel: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1200&q=75&fit=crop', imgAlt: 'Site merdiven ve ortak alan bakımı', bolge: 'Develi', sira: 6 },
+    ];
+
+    const REFERANSLAR = [
+      { isim: 'Ahmet Y.', unvan: 'Site Yöneticisi — Palmiye Sitesi', yorum: '3 yıldır çalışıyoruz, bir gün bile aksama olmadı. Personel izne çıktığında yedek gönderiyorlar.', puan: 5, sira: 1 },
+      { isim: 'Fatma K.', unvan: 'Apartman Yöneticisi — Gül Apartmanı', yorum: 'Merdivenler ve giriş her zaman tertemiz. Kat malikleri kurulunda herkes memnun.', puan: 5, sira: 2 },
+      { isim: 'Mehmet D.', unvan: 'Yönetim Şirketi — MDY Gayrimenkul', yorum: 'Kurumsal, sözleşmeli ve faturalı çalışmaları bizim için en büyük artı.', puan: 5, sira: 3 },
+      { isim: 'Selin A.', unvan: 'Proje Sorumlusu — Hacılar Konut Projesi', yorum: 'İnşaat sonrası teslim temizliğini zamanında ve eksiksiz teslim ettiler. Tavsiye ederim.', puan: 5, sira: 4 },
+      { isim: 'Hakan T.', unvan: 'Site Yöneticisi — Develi Bahçe Sitesi', yorum: 'Çevre temizliği ve bahçe bakımı ile site görünümümüz tamamen değişti. Çok memnunuz.', puan: 5, sira: 5 },
+      { isim: 'Burak S.', unvan: 'Ofis Yöneticisi — Kocasinan İş Merkezi', yorum: 'Ofisimizi her gün temiz teslim alıyoruz, ekip hep zamanında ve düzenli çalışıyor.', puan: 5, sira: 6 },
+    ];
+
+    document.getElementById('seedBtn').addEventListener('click', async () => {
+      const btn = document.getElementById('seedBtn');
+      const statusBox = document.getElementById('seedStatus');
+      btn.disabled = true;
+      btn.textContent = 'Tohumlanıyor…';
+      statusBox.innerHTML = '';
+
+      try {
+        // Hizmetler: doc ID = slug (setDoc)
+        await Promise.all(HIZMETLER.map((h) => {
+          const { slug, ...data } = h;
+          return setDoc(doc(db, 'hizmetler', slug), data, { merge: true });
+        }));
+
+        // Bölgeler: mevcut kayıtları temizlemeden, slug bazlı setDoc (idempotent)
+        await Promise.all(BOLGELER.map((b) => {
+          const { slug, ...data } = b;
+          return setDoc(doc(db, 'bolgeler', slug), data, { merge: true });
+        }));
+
+        // SSS: koleksiyon zaten boşsa ekle (tekrar tekrar çalıştırınca kopya oluşmasın)
+        const sssSnap = await getDocs(collection(db, 'sss'));
+        if (sssSnap.empty) {
+          await Promise.all(SSS.map((s) => addDoc(collection(db, 'sss'), s)));
+        }
+
+        // Çalışmalar: koleksiyon zaten boşsa ekle
+        const worksSnap = await getDocs(collection(db, 'calismalar'));
+        if (worksSnap.empty) {
+          await Promise.all(CALISMALAR.map((c) => addDoc(collection(db, 'calismalar'), c)));
+        }
+
+        // Referanslar: koleksiyon zaten boşsa ekle
+        const refSnap = await getDocs(collection(db, 'referanslar'));
+        if (refSnap.empty) {
+          await Promise.all(REFERANSLAR.map((r) => addDoc(collection(db, 'referanslar'), r)));
+        }
+
+        // Ana sayfa istatistikleri: doküman zaten varsa (admin panelden düzenlenmiş olabilir) dokunma
+        const statSnap = await getDoc(doc(db, 'ayarlar', 'istatistikler'));
+        if (!statSnap.exists()) {
+          await setDoc(doc(db, 'ayarlar', 'istatistikler'), {
+            tamamlananHizmetler: 120,
+            devamEdenHizmetler: 0,
+            memnuniyetYuzde: 98,
+            deneyimYili: 10,
+          });
+        }
+
+        statusBox.innerHTML = `<div class="admin-badge admin-badge--done">✓ ${HIZMETLER.length} hizmet, ${BOLGELER.length} bölge, ${sssSnap.empty ? SSS.length : sssSnap.size} SSS, ${worksSnap.empty ? CALISMALAR.length : worksSnap.size} çalışma, ${refSnap.empty ? REFERANSLAR.length : refSnap.size} referans, istatistikler Firestore'a yazıldı</div>`;
+        showToast('İçerik tohumlandı', 'success');
+      } catch (err) {
+        statusBox.innerHTML = `<div class="admin-badge admin-badge--new">Hata: ${err.message}</div>`;
+        showToast('Tohumlama başarısız: ' + err.message, 'error');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Tüm İçeriği Tohumla';
+      }
+    });
+
+    requireAuth((user) => {
+      initAdminShell(user);
+    });
+  </script>
+</body>
+</html>

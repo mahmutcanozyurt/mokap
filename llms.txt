@@ -1,0 +1,15 @@
+# MOKAP Temizlik Hizmetleri
+
+> Kayseri'de apartman, site ve işyerleri için profesyonel kapıcılık, temizlik ve bina bakım hizmetleri. Sigortalı personel, şeffaf sözleşme, ücretsiz keşif.
+
+Hizmet bölgeleri: Melikgazi, Kocasinan, Talas, Hacılar, İncesu, Develi (Kayseri).
+
+## Sayfalar
+
+- [Hizmetler](https://mokaptemizlik.com.tr/hizmetler.html): Apartman, merdiven, ev, inşaat sonrası, ofis, AVM, fabrika temizliği ve dezenfeksiyon hizmetlerinin tam listesi.
+- [Bölgeler](https://mokaptemizlik.com.tr/bolgeler.html): Hizmet verilen 6 Kayseri ilçesi ve mahalle detayları.
+- [SSS](https://mokaptemizlik.com.tr/sss.html): Fiyatlandırma, sözleşme, personel sigortası ve hizmet kapsamı hakkında sık sorulan sorular.
+- [İletişim](https://mokaptemizlik.com.tr/iletisim.html): Telefon, WhatsApp, adres ve çalışma saatleri.
+- [Teklif Al](https://mokaptemizlik.com.tr/teklif.html): Ücretsiz keşif ve teklif formu.
+- [Çalışmalar](https://mokaptemizlik.com.tr/calismalar.html): Tamamlanan proje örnekleri.
+- [Referanslar](https://mokaptemizlik.com.tr/referanslar.html): Müşteri yorumları.

@@ -1,0 +1,13 @@
+{
+  "name": "mco-kapicilik",
+  "version": "1.0.0",
+  "description": "MCO Kapıcılık Hizmetleri — apartman ve site temizlik/bakım hizmetleri tanıtım ve lead toplama sitesi",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

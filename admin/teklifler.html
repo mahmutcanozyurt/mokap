@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Teklif Talepleri — Admin Panel</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="icon" type="image/png" href="../assets/img/mokap-logo-icon.png">
+</head>
+<body class="admin-body">
+
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="adminSidebar">
+      <button class="admin-sidebar__close" id="adminSidebarClose" aria-label="Menüyü kapat"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      <a href="index.html" class="admin-sidebar__logo">
+        <img src="../assets/img/mokap-logo-icon.png" alt="MOKAP" width="30" height="30">
+        MOKAP<span>Temizlik</span>
+      </a>
+      <a href="index.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+        Genel Bakış
+      </a>
+      <a href="teklifler.html" class="admin-nav-link is-active">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+        Teklif Talepleri
+      </a>
+      <a href="hizmetler.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+        Hizmetler
+      </a>
+      <a href="calismalar.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+        Çalışmalar
+      </a>
+      <a href="referanslar.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+        Referanslar
+      </a>
+      <a href="bolgeler.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+        Bölgeler
+      </a>
+      <a href="sss.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+        SSS
+      </a>
+      <a href="istatistikler.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+        İstatistikler
+      </a>
+      <a href="seed.html" class="admin-nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9Z"/><path d="M12 22C7.03 22 3 17.97 3 13c4.97 0 9 4.03 9 9Z"/><path d="M12 13c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9Z"/><path d="M12 13C7.03 13 3 8.97 3 4c4.97 0 9 4.03 9 9Z"/></svg>
+        İçerik Tohumlama
+      </a>
+      <div class="admin-sidebar__footer">
+        <div class="admin-sidebar__user" id="adminUserEmail">…</div>
+        <button class="admin-logout-btn" id="adminLogoutBtn">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Çıkış Yap
+        </button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-header">
+        <button class="admin-nav-toggle" id="adminNavToggle" aria-label="Menü">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+        <div>
+          <h1>Teklif Talepleri</h1>
+          <p>Formdan gelen tüm başvurular.</p>
+        </div>
+        <select class="admin-select" id="statusFilter">
+          <option value="">Tüm Durumlar</option>
+          <option value="yeni">Yeni</option>
+          <option value="aranacak">Aranacak</option>
+          <option value="tamamlandi">Tamamlandı</option>
+        </select>
+      </div>
+
+      <div class="admin-panel">
+        <div style="overflow-x:auto">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Ad Soyad</th>
+                <th>Telefon</th>
+                <th>Mekân / Bölge</th>
+                <th>Hizmetler</th>
+                <th>Tarih</th>
+                <th>Durum</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="quotesTableBody">
+              <tr><td colspan="7"><div class="admin-loading">Yükleniyor…</div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module">
+    import { requireAuth, initAdminShell, showToast } from '../js/admin-auth.js';
+    import { db } from '../js/firebase-init.js';
+    import { collection, getDocs, query, orderBy, doc, updateDoc, deleteDoc, increment } from 'https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js';
+
+    let allDocs = [];
+
+    function statusLabel(s) {
+      return { yeni: 'Yeni', aranacak: 'Aranacak', tamamlandi: 'Tamamlandı' }[s] || 'Yeni';
+    }
+    function statusClass(s) {
+      return { yeni: 'new', aranacak: 'progress', tamamlandi: 'done' }[s] || 'new';
+    }
+
+    function render(filter) {
+      const tbody = document.getElementById('quotesTableBody');
+      const rows = allDocs.filter((d) => !filter || (d.status || 'yeni') === filter);
+
+      if (!rows.length) {
+        tbody.innerHTML = '<tr><td colspan="7"><div class="admin-empty">Kayıt bulunamadı.</div></td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = rows.map((d) => {
+        const t = d.tarih?.toDate ? d.tarih.toDate() : new Date(d.tarih);
+        const tarihStr = t.toLocaleDateString('tr-TR', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+        const hizmetler = Array.isArray(d.hizmetler) ? d.hizmetler.join(', ') : '—';
+        const status = d.status || 'yeni';
+        return `
+          <tr>
+            <td><strong>${d.adSoyad || '—'}</strong>${d.eposta ? `<br><span style="color:var(--color-text-muted);font-size:0.85rem">${d.eposta}</span>` : ''}</td>
+            <td><a href="tel:${d.telefon}" style="color:var(--color-accent)">${d.telefon || '—'}</a></td>
+            <td>${d.mekanTipi || d.binaTipi || '—'}<br><span style="color:var(--color-text-muted);font-size:0.85rem">${d.bolge || ''} · ${d.buyukluk || d.daireSayisi || ''}</span></td>
+            <td style="max-width:220px">${hizmetler}${d.notlar ? `<br><span style="color:var(--color-text-muted);font-size:0.85rem">Not: ${d.notlar}</span>` : ''}</td>
+            <td style="white-space:nowrap">${tarihStr}</td>
+            <td>
+              <select class="admin-select" data-id="${d._id}">
+                <option value="yeni" ${status === 'yeni' ? 'selected' : ''}>Yeni</option>
+                <option value="aranacak" ${status === 'aranacak' ? 'selected' : ''}>Aranacak</option>
+                <option value="tamamlandi" ${status === 'tamamlandi' ? 'selected' : ''}>Tamamlandı</option>
+              </select>
+            </td>
+            <td>
+              <button class="admin-icon-btn admin-icon-btn--danger" data-delete="${d._id}" title="Talebi sil">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              </button>
+            </td>
+          </tr>`;
+      }).join('');
+
+      tbody.querySelectorAll('button[data-delete]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          if (!confirm('Bu teklif talebini kalıcı olarak silmek istediğinize emin misiniz?')) return;
+          const id = btn.dataset.delete;
+          const rec = allDocs.find((d) => d._id === id);
+          const durum = rec ? (rec.status || 'yeni') : 'yeni';
+          try {
+            await deleteDoc(doc(db, 'teklifler', id));
+            allDocs = allDocs.filter((d) => d._id !== id);
+            render(document.getElementById('statusFilter').value);
+
+            // Silinen talep hangi sayaca dahilse (Tamamlanan veya Devam Eden) oradan 1 düş
+            const alan = durum === 'tamamlandi' ? 'tamamlananHizmetler' : 'devamEdenHizmetler';
+            updateDoc(doc(db, 'ayarlar', 'istatistikler'), { [alan]: increment(-1) }).catch((err) => {
+              console.error('İstatistik sayacı güncellenemedi:', err);
+            });
+
+            showToast('Talep silindi', 'success');
+          } catch (err) {
+            showToast('Silme başarısız: ' + err.message, 'error');
+          }
+        });
+      });
+
+      tbody.querySelectorAll('select[data-id]').forEach((sel) => {
+        sel.addEventListener('change', async () => {
+          const id = sel.dataset.id;
+          const rec = allDocs.find((d) => d._id === id);
+          const eskiDurum = rec ? (rec.status || 'yeni') : 'yeni';
+          const yeniDurum = sel.value;
+          try {
+            await updateDoc(doc(db, 'teklifler', id), { status: yeniDurum });
+            if (rec) rec.status = yeniDurum;
+
+            // Durum "tamamlandı" ile diğerleri arasında geçiş yaptıysa ana sayfa sayaçlarını otomatik güncelle
+            const eskiTamamlandi = eskiDurum === 'tamamlandi';
+            const yeniTamamlandi = yeniDurum === 'tamamlandi';
+            if (eskiTamamlandi !== yeniTamamlandi) {
+              const yon = yeniTamamlandi ? 1 : -1;
+              updateDoc(doc(db, 'ayarlar', 'istatistikler'), {
+                tamamlananHizmetler: increment(yon),
+                devamEdenHizmetler: increment(-yon),
+              }).catch((err) => console.error('İstatistik sayacı güncellenemedi:', err));
+            }
+
+            showToast('Durum güncellendi', 'success');
+          } catch (err) {
+            showToast('Güncelleme başarısız: ' + err.message, 'error');
+          }
+        });
+      });
+    }
+
+    requireAuth(async (user) => {
+      initAdminShell(user);
+
+      const q = query(collection(db, 'teklifler'), orderBy('tarih', 'desc'));
+      const snap = await getDocs(q);
+      allDocs = snap.docs.map((d) => ({ _id: d.id, ...d.data() }));
+      render('');
+
+      document.getElementById('statusFilter').addEventListener('change', (e) => render(e.target.value));
+    });
+  </script>
+</body>
+</html>
